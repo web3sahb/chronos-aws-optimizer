@@ -1,0 +1,16 @@
+# Chronos Configuration
+aws:
+  regions:
+    - us-east-1
+    - eu-west-1
+  # Default to report-only for safety
+  report_only: true
+
+thresholds:
+  ec2:
+    max_cpu_utilization: 10.0 # Flag instances under 10% CPU
+    max_days_unused: 30
+
+reporting:
+  slack_webhook: "" # Leave empty for now
+  output_dir: "./outputs"
